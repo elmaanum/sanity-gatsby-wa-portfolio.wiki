@@ -2,7 +2,8 @@
 
 _Work in Progress_
 
-```Projects:
+```
+Projects:
   images: [{
       Figure: Figure
       priority: int
