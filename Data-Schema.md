@@ -2,7 +2,7 @@
 
 _Work in Progress_
 
-`Projects:
+```Projects:
   images: [{
       Figure: Figure
       priority: int
@@ -34,4 +34,4 @@ People:
   Name: string
   Credentials: text
   Image: Figure
-`
+```
