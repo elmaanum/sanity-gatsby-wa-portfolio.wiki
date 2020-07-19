@@ -1,5 +1,3 @@
-# Data Schema
-
 _Work in Progress_
 
 ```
